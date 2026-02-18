@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stock Market Analysis</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Stock Market Analysis (NIFTY50)</h1>
+    <div class="controls">
+      <label>Company:
+        <select id="companySelect"></select>
+      </label>
+      <label>Start: <input type="date" id="startDate" /></label>
+      <label>End: <input type="date" id="endDate" /></label>
+      <label>MA window: <input type="number" id="maWindow" min="1" value="20" /></label>
+      <button id="loadBtn">Load</button>
+    </div>
+
+    <div id="metrics" class="card"></div>
+
+    <canvas id="priceChart" height="120"></canvas>
+    <canvas id="maChart" height="80"></canvas>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
